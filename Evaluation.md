@@ -6,7 +6,7 @@
 
 Result: data folders in `\baseline\data\`
 
-...
+<img src="https://github.com/Voice-Privacy-Challenge/Voice-Privacy-Challenge-2020/blob/master/baseline/fig/data_dir.jpg" width="60%" height="60%">
 
 These folders are the Kaldi format data containing: `utt2spk`, `spk2utt`, `spk2gender`, `wav.scp` and additionally trials and enrolls files in the corresponding directories.
 
