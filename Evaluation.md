@@ -1,8 +1,8 @@
 ##  To run evaluation on anonymized data:
 
- 1.   Run Stages 0-1.
+ 1.   Run **Stages 0-1** (download dev+test data and evaluation models)
 
- 2.   Run Stage 8.
+ 2.   Run **Stage 8** (prepare evaluation data)
 
 Result: data folders in `\baseline\data\`
 
@@ -24,7 +24,7 @@ and put the anonymized data for each corresponding folder with name `data/$name`
 
 `*trials_m_all` and `*trials_f_all` - are data corresponding to the joint trial lists for common and different parts of the vctk data sets (they should be anonymized together, but evaluated separately).
 
-  4. Run Stages 10-14.
+  4. Run **Stages 10-14** (evaluation)
 
 Results and scores for submission:
 
