@@ -1,3 +1,5 @@
+* **13.05.2020** - updated [RESULTS_baseline](https://github.com/Voice-Privacy-Challenge/Voice-Privacy-Challenge-2020/blob/master/baseline/RESULTS_baseline) (plda) and added [RESULTS_baseline_cosine](https://github.com/Voice-Privacy-Challenge/Voice-Privacy-Challenge-2020/blob/master/baseline/RESULTS_baseline) (cosine)
+* **13.05.2020** - version 1.3 of the evaluation plan: https://www.voiceprivacychallenge.org/docs/VoicePrivacy_2020_Eval_Plan_v1_3.pdf
 * **17.03.2020** - version 1.2 of the evaluation plan: https://www.voiceprivacychallenge.org/docs/VoicePrivacy_2020_Eval_Plan_v1_2.pdf
 * **16.03.2020** - clean-up script to delete data in order to rerun anonymization and evaluation: [cleanup.sh](https://github.com/Voice-Privacy-Challenge/Voice-Privacy-Challenge-2020/blob/master/baseline/cleanup.sh)
 * **15.03.2020** - bugfix and updated results for Baseline-1
