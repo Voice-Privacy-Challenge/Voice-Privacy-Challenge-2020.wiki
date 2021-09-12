@@ -1,4 +1,5 @@
 * **10.11.2020** - add ASV and ASR models trained on anonymized data for the primary baseline (asr_eval_b1_anon and asv_eval_b1_anon in models.tar.gz)
+https://www.voiceprivacychallenge.org/docs/VoicePrivacy2020_post_evaluation.pdf
 * **30.08.2020** - add ZEBRA (Zero Evidence Biometric Recognition Assessment: https://gitlab.eurecom.fr/nautsch/zebra) metrics: expected empirical cross-entropy (on the population and individual level). Paper: https://arxiv.org/pdf/2005.09413.pdf
 * **29.08.2020** - add De-Identification & Gain of voice distinctiveness metrics. Paper: https://arxiv.org/pdf/2008.13144.pdf
 * **30.07.2020** - add linkability metric. 
