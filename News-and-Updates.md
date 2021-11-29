@@ -1,4 +1,4 @@
-* **01.09.2020** - challenge results: https://arxiv.org/pdf/2109.00648.pdf  and     https://hal.archives-ouvertes.fr/hal-03335126v1  
+* **01.09.2020** - challenge results: https://arxiv.org/pdf/2109.00648.pdf  and     https://hal.archives-ouvertes.fr/hal-03335126v5 
 * **10.11.2020** - add ASV and ASR models trained on anonymized data for the primary baseline (asr_eval_b1_anon and asv_eval_b1_anon in models.tar.gz)
 https://www.voiceprivacychallenge.org/docs/VoicePrivacy2020_post_evaluation.pdf
 * **30.08.2020** - add ZEBRA (Zero Evidence Biometric Recognition Assessment: https://gitlab.eurecom.fr/nautsch/zebra) metrics: expected empirical cross-entropy (on the population and individual level). Paper: https://arxiv.org/pdf/2005.09413.pdf
